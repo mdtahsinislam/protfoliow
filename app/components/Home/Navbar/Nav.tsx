@@ -160,7 +160,7 @@ function Nav({ openNav }: Props) {
   }, []);
 
   return (
-    <div className={`transition-all duration-200 h-[10vh] fixed w-full z-[1000] ${navBg ? 'bg-[#0f142ed9] shadow-md' : ''}`}>
+    <div className={`transition-all duration-200 h-[10vh] fixed inset-0  w-full z-[1002] ${navBg ? 'bg-[#0f142ed9] shadow-md' : ''}`}>
       <div className='flex items-center justify-between w-[90%] h-full mx-auto'>
         {/* Logo */}
         <div className='flex items-center space-x-2'>

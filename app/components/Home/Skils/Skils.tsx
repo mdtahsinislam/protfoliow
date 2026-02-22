@@ -2,7 +2,10 @@
 
 "use client"
 import React from 'react'
-import { SiExpress, SiFirebase, SiJavascript, SiMongodb, SiNextdotjs, SiNodedotjs, SiReact, SiTailwindcss, SiTypescript } from 'react-icons/si'
+import { FaCcStripe, FaServer } from 'react-icons/fa'
+import { FaSquareGithub } from 'react-icons/fa6'
+import { IoLogoVercel } from 'react-icons/io5'
+import { SiDaisyui, SiExpress, SiFirebase, SiJavascript, SiMongodb, SiNextdotjs, SiNodedotjs, SiReact, SiTailwindcss, SiTypescript } from 'react-icons/si'
 
 import Tilt from 'react-parallax-tilt'
 
@@ -52,11 +55,36 @@ const skils=[
     name: 'MongoDB',
     icon: <SiMongodb />,
     percentage: 90,
+  },
+  {
+    name: 'Vercel',
+    icon: <IoLogoVercel />,
+    percentage: 90,
+  },
+  {
+    name: 'Stripe',
+    icon: <FaCcStripe />,
+    percentage: 90,
+  },
+  {
+    name: 'Daisyui',
+    icon: <SiDaisyui />,
+    percentage: 90,
+  },
+  {
+    name: 'RESTful APIs',
+    icon: <FaServer />,
+    percentage: 90,
+  },
+  {
+    name: 'GitHub',
+    icon: <FaSquareGithub />,
+    percentage: 90,
   }
 ]
-const Skils = () => {
+const Skils = () => { 
   return (
-    <div className='text-white pt-24 pb-16'>
+    <div className='text-white pt-24 pb-16 max-w-7xl mx-auto'>
      <h1 className="text-center text-2xl md:text-4xl xl:text-5xl font-bold text-cyan-500">
        <span className='text-white'> My</span> Skils
       </h1>

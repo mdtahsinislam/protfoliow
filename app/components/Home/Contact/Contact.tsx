@@ -468,7 +468,7 @@ const Contact = () => {
   };
 
   return (
-    <div className="pt-16 pb-16 bg-gray-900 text-white">
+    <div className="pt-24 pb-16 bg-gray-900 text-white">
       <div className="w-[90%] md:w-[80%] lg:w-[70%] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
         
         {/* Left Section */}
@@ -512,7 +512,7 @@ const Contact = () => {
             </a>
 
             <p className='flex mt-3 text-xl hover:text-cyan-400'>
-              <TbPhoneCall className='text-xl hover:text-cyan-400' /> +8801610245487
+              <TbPhoneCall className='text-xl hover:text-cyan-400' /> +8801610245487 <span className='ml-1'>  Whats app</span>
             </p>
             <p className='flex text-xl mt-3 hover:text-cyan-400'>
               <SlLocationPin /> 

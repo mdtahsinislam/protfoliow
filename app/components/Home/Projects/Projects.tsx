@@ -680,12 +680,22 @@ import React, { useState } from "react";
 import Image from "next/image";
 
 type Technology = { name: string };
+// type Project = {
+//   title: string;
+//   description: string;
+//   technologies: Technology[];
+//   frontendRepo: string;
+//   backendRepo: string;
+//   liveLink: string;
+//   imagePath: string;
+// };
 type Project = {
   title: string;
   description: string;
   technologies: Technology[];
-  frontendRepo: string;
-  backendRepo: string;
+  frontendRepo?: string;
+  backendRepo?: string;
+  repo?: string; // ✅ Add this line
   liveLink: string;
   imagePath: string;
 };
@@ -740,6 +750,57 @@ const projects: Project[] = [
     liveLink: "https://resturentmanagement-website.web.app/",
     imagePath: "/images/fmii.png",
   },
+
+//nextjs
+// {
+//     title: "BuyFlow-E-commerce WEBSITE",
+//     description:
+//       "BuyFlow-ECommerce Website By Next.js 16 TypeScript & MongoDB.",
+//     technologies: [
+//       { name: "Next.js " },
+//       { name: "TypeScript" },
+//       { name: "MongoDB" },
+//       { name: "Stripe" },
+//       { name: "Auth.js" },
+//       { name: "React icons" },
+//       { name: "Tailwind CSS" },
+//        { name: "Shadcn" },
+//        { name: "daiyUi" },
+      
+//       { name: "JWT" },
+//       { name: "vircel" },
+//       { name: "Git-Hub" },
+//     ],
+//     Repo:
+//       "https://github.com/mdtahsinislam/buyflow?tab=readme-ov-file",
+//     backendRepo:
+//       "#",
+//     liveLink: "https://buyflow-sooty.vercel.app/",
+//     imagePath: "/images/fmii.png",
+//   },
+{
+  title: "BuyFlow-E-commerce WEBSITE",
+  description:
+    "BuyFlow is a modern full-stack E-commerce Product's Sealing platform built using Next.js 16, TypeScript, and MongoDB. It includes authentication, payments, and a clean responsive UI.",
+  technologies: [
+    { name: "Next.js" },
+    { name: "TypeScript" },
+    { name: "MongoDB" },
+    { name: "Stripe" },
+    { name: "Auth.js" },
+    { name: "React Icons" },
+    { name: "Tailwind CSS" },
+    { name: "Shadcn" },
+    { name: "DaisyUI" },
+    { name: "JWT" },
+    { name: "Vercel" },
+    { name: "GitHub" },
+  ],
+  repo: "https://github.com/mdtahsinislam/buyflow",
+  liveLink: "https://buyflow-sooty.vercel.app/",
+  imagePath: "/images/bff.png",
+},
+
   {
     title: "Plant Care Tracker",
     description:
@@ -778,7 +839,7 @@ const Projects: React.FC = () => {
   };
 
   return (
-    <div className="pt-16 pb-16 bg-gray-900 text-white">
+    <div className="pt-24 pb-16 bg-gray-900 text-white">
       <h1 className="text-center text-2xl md:text-4xl xl:text-5xl font-bold text-cyan-500">
         My Projects
       </h1>
@@ -838,7 +899,7 @@ const Projects: React.FC = () => {
                       </div>
                     </div>
 
-                    <div className="mt-6 space-y-3">
+                    {/* <div className="mt-6 space-y-3">
                       <div className="flex flex-wrap items-center gap-3">
                         <p className="font-bold text-base">Frontend:</p>
                         <a
@@ -870,7 +931,51 @@ const Projects: React.FC = () => {
                           GitHub Repo
                         </a>
                       </div>
-                    </div>
+                    </div> */}
+
+<div className="mt-6 space-y-3">
+  {project.frontendRepo || project.repo ? (
+    <div className="flex flex-wrap items-center gap-3">
+      <p className="font-bold text-base">Frontend:</p>
+      <a
+        href={project.frontendRepo || project.repo}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="px-3 py-1 bg-black rounded-md hover:bg-gray-800 transition-all text-sm"
+      >
+        GitHub Repo
+      </a>
+      {project.liveLink && (
+        <a
+          href={project.liveLink}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline text-sm hover:no-underline text-cyan-400"
+        >
+          Live Link
+        </a>
+      )}
+    </div>
+  ) : null}
+
+  {project.backendRepo && project.backendRepo !== "#" && (
+    <div className="flex flex-wrap items-center gap-3">
+      <p className="font-bold text-base">Backend:</p>
+      <a
+        href={project.backendRepo}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="px-3 py-1 bg-black rounded-md hover:bg-gray-800 transition-all text-sm"
+      >
+        GitHub Repo
+      </a>
+    </div>
+  )}
+</div>
+
+
+
+
                   </div>
                 )}
               </div>

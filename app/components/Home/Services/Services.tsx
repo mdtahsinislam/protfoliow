@@ -3,7 +3,7 @@ import ServiceCard from './ServiceCard'
 
 const Services = () => {
   return (
-    <div className='pt-12 pb-12 '>
+    <div className='pt-24 pb-12 '>
         
         <h1 className='text-center  text-4xl  font-bold text-cyan-600'>
          About-Me   
