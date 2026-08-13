@@ -25,7 +25,7 @@ const Hero = () => {
    <ParticlesHero />
 
       <div className='relative z-10 flex  flex-col  items-center'>
-        <Image src="/images/me.png" alt="hero" width={200} height={250} className='rounded-full border-8 border-[#0c0c48aa]' />
+        <Image src="/images/git-gpt.png" alt="hero" width={200} height={250} className='rounded-full border-8 border-[#0c0c48aa]' />
         <h1 className='text-2xl sm:text-4xl md:text-5xl lg:text-6xl mt-6 text-center font-bold  tracking-wide'>Creating web Products, <br /> <span className='text-cyan-200'>brands, and Experiece .</span> </h1>
         <h2 className='mt-5 text-sm px-2 text-center sm:text-2xl font-medium flex items-center'>
             Hi! I am MD Tahsin Islam Chowdhury - A Passionate <br /> <span className='text-cyan-300 font-bold'>
@@ -35,7 +35,7 @@ const Hero = () => {
                       'Student of CSE',
                       'Programmer',
                         'Web Developer',
-                        'MERN Stack Developer',
+                       
                         'Growing as a Full Stack Developer'
                     ],
                     autoStart:true,
@@ -50,7 +50,7 @@ const Hero = () => {
                <div className='flex gap-3.5 mt-4'>
   {/* View Resume Button */}
   <a 
-    href="/Md. Tahsin Islam Chowdhury Resume.pdf" 
+    href="/Md. Tahsin Islam Chowdhury Resumee.pdf" 
     target="_blank" 
     rel="noopener noreferrer"
     className='px-8 py-3.5 text-sm cursor-pointer rounded-lg bg-blue-800 hover:bg-blue-900 transition-all duration-300 text-white flex items-center space-x-2'
@@ -61,7 +61,7 @@ const Hero = () => {
   
   {/* Download Resume Button */}
   <a 
-    href="/RESUME-MD-Tahsin-Islam-Chowdhury.pdf" 
+    href="/Md. Tahsin Islam Chowdhury Resumee.pdf" 
     download="Your-Name-Resume.pdf"
     className='px-8 py-3.5 text-sm cursor-pointer rounded-lg bg-blue-800 hover:bg-blue-900 transition-all duration-300 text-white flex items-center space-x-2'
   >

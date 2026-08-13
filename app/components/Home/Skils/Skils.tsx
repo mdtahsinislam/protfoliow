@@ -5,7 +5,7 @@ import React from 'react'
 import { FaCcStripe, FaServer } from 'react-icons/fa'
 import { FaSquareGithub } from 'react-icons/fa6'
 import { IoLogoVercel } from 'react-icons/io5'
-import { SiDaisyui, SiExpress, SiFirebase, SiJavascript, SiMongodb, SiNextdotjs, SiNodedotjs, SiReact, SiTailwindcss, SiTypescript } from 'react-icons/si'
+import { SiDaisyui, SiExpress, SiFirebase, SiJavascript, SiMongodb, SiNextdotjs, SiNodedotjs, SiPrisma, SiReact, SiTailwindcss, SiTypescript } from 'react-icons/si'
 
 import Tilt from 'react-parallax-tilt'
 
@@ -80,7 +80,13 @@ const skils=[
     name: 'GitHub',
     icon: <FaSquareGithub />,
     percentage: 90,
-  }
+  },
+  {
+    name:'Prisma',
+    icon:<SiPrisma />,
+    percentage: 90,
+  },
+
 ]
 const Skils = () => { 
   return (
