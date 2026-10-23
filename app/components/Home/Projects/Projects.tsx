@@ -769,6 +769,29 @@ const projects: Project[] = [
   liveLink: "https://fixitnow-frontend-psi.vercel.app/",
   imagePath: "/images/Flixtit.png",
 },
+{
+  title: "Project Management SaaS 📋",
+  description:
+    " A modern, responsive travel web application built with Next.js + TypeScript.Home Service Platform – Next.js ; TypeScript",
+  technologies: [
+    { name: "Next.js" },
+    { name: "TypeScript" },
+    { name: "MongoDB" },
+    { name: "Stripe" },
+    { name: "Auth.js" },
+    { name: "React Icons" },
+    { name: "Tailwind CSS" },
+    { name: "Shadcn" },
+    { name: "DaisyUI" },
+    { name: "JWT" },
+    { name: "Vercel" },
+    { name: "GitHub" },
+    {name:"Prisma"},
+  ],
+  repo: "https://github.com/mdtahsinislam/project-management-saas-frontend",
+  liveLink: "https://project-management-saas-frontend-one.vercel.app/",
+  imagePath: "/images/project-management.png",
+},
   {
     title: "Restaurant Management",
     description:
